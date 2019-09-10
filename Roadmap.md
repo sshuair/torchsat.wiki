@@ -11,6 +11,7 @@ Develop roadmap
     - Detection: RetinaNet
 3. Dockerfile & Docker image
 4. Docs: foucus on introduction
+5. pypi package
 
 ### v0.2.0  -  2019/09/30 
 1. training script
