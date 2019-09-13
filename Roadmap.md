@@ -9,9 +9,10 @@ Develop roadmap
     - Classification: Resnet, DenseNet, ResNext ✔️
     - Segmentation: UNet, UNet101 ✔️
     - Detection: RetinaNet
-3. Dockerfile & Docker image
-4. Docs: foucus on introduction
-5. pypi package
+3. Github Action auto test  ✔️
+4. Dockerfile & Docker image
+5. Docs: foucus on introduction
+6. pypi package
 
 ### v0.2.0  -  2019/09/30 
 1. training script
