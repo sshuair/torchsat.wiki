@@ -14,7 +14,7 @@ Develop roadmap
 5. Docs: foucus on introduction
 6. pypi package
 
-### v0.2.0  -  2019/09/30 
+### v0.2.0
 1. training script
     - Classification
     - Segmentation
@@ -28,22 +28,23 @@ Develop roadmap
     - Segmentation
     - Detection
 
-### V0.3.0  -  2019/10/15 
+### V0.3.0
 1. Tensorboard
 2. More Models
     - Classification: 
     - Segmentation: 
     - Detection: 
 
-### v0.4.0  -  2019/10/30 
+### v0.4.0 
 1. Large Dataset Loader, such as SpaceNet, xView, BigEarthNet...
 2. Data Prepare tools.
 
-### v1.0.0rc0 -  2019/11/10
+### v1.0.0rc0
 1. focus on Documents
-2. maybe website?
+2. bug fix
+2. maybe website？
 
-### v1.0.0 - 2019/11/15
+### v1.0.0
 1. first stable version release
 
 ### v1.1.0
