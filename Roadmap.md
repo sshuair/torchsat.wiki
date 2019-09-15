@@ -11,7 +11,7 @@ Develop roadmap
     - Detection: RetinaNet
 3. Github Action auto test  ✔️
 4. Dockerfile & Docker image
-5. readthedocs: foucus on introduction
+5. readthedocs: foucus on introduction ✔️
 6. pypi package
 
 ### v0.2.0
