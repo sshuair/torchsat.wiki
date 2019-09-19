@@ -8,8 +8,8 @@ Develop roadmap
 2. models
     - Classification: Resnet, DenseNet, ResNext ✔️
     - Segmentation: UNet, UNet101 ✔️
-3. Github Action auto test  ✔️
-4. Dockerfile & Docker image
+3. Github Action auto test ✔️
+4. Dockerfile & Docker image ✔️
 5. readthedocs: foucus on introduction ✔️
 6. pypi package
 
@@ -24,13 +24,13 @@ Develop roadmap
     - Classification
     - Segmentation
 
-### V0.3.0
+### v0.3.0
 1. Tensorboard
 2. More Models
     - Classification: 
     - Segmentation: 
 
-### v0.4.0 
+### v0.4.0
 1. Large Dataset Loader, such as SpaceNet, xView, BigEarthNet...
 2. Data Prepare tools.
 
