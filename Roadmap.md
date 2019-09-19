@@ -6,8 +6,8 @@ Develop roadmap
     - Segmentation ✔️
     - Detection ✔️
 2. models
-    - Classification: Resnet, DenseNet, ResNext ✔️
-    - Segmentation: UNet, UNet101 ✔️
+    - Classification: Resnet, DenseNet, ResNext ... ✔️
+    - Segmentation: UNet, UNet34, UNet101, UNet152 ✔️
 3. Github Action auto test ✔️
 4. Dockerfile & Docker image ✔️
 5. readthedocs: foucus on introduction ✔️
