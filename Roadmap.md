@@ -1,6 +1,6 @@
 Develop roadmap
 
-### v0.1.0
+### v0.0.1
 1. data augmentation ✔️
     - Classification ✔️
     - Segmentation ✔️
@@ -13,7 +13,7 @@ Develop roadmap
 5. readthedocs: foucus on introduction ✔️
 6. pypi package ✔️
 
-### v0.2.0
+### v0.0.2
 1. training script
     - Classification
     - Segmentation
@@ -24,27 +24,27 @@ Develop roadmap
     - Classification
     - Segmentation
 
-### v0.3.0
+### v0.0.3
 1. Tensorboard
 2. More Models
     - Classification: 
     - Segmentation: 
 
-### v0.4.0
+### v0.0.4
 1. Large Dataset Loader, such as SpaceNet, xView, BigEarthNet...
 2. Data Prepare tools.
 
-### v0.5.0
+### v0.0.5
 1. detection models
 2. detection training
 
-### v1.0.0rc0
+### v0.1.0
 1. focus on Documents
 2. bug fix
 2. maybe website？
 
-### v1.0.0
+### v1.0.0?
 1. first stable version release
 
-### v1.1.0
+### v1.1.0?
 1. Multi-GPU Training?
