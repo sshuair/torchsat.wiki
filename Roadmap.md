@@ -38,6 +38,11 @@ Develop roadmap
 1. detection models
 2. detection training
 
+### v0.0.6
+1. more specific task
+  - change detection
+  - time series pixel classification(for crop type or land cover classification)
+
 ### v0.1.0
 1. focus on Documents
 2. bug fix
